@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glyfolio — coming soon</title>
+<meta name="description" content="Glyfolio: insulin plans, made clear. Coming soon.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #0E1A2B; --teal: #0B6B66; --muted: #4A5A70; --bg: #F4F7F9; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    color: var(--ink);
+    background: var(--bg);
+    display: flex; flex-direction: column; min-height: 100vh;
+  }
+  main {
+    flex: 1; display: flex; flex-direction: column; justify-content: center;
+    max-width: 720px; width: 100%; margin: 0 auto; padding: 48px 28px;
+  }
+  .logo { display: flex; align-items: center; gap: 16px; }
+  .logo svg { width: 64px; height: 70px; flex: none; }
+  .word { font-family: "Space Grotesk", sans-serif; font-weight: 700; font-size: 40px; letter-spacing: -1px; }
+  .tm { font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; letter-spacing: 0; margin-left: 2px; vertical-align: super; color: var(--muted); }
+  h1 {
+    font-family: "Space Grotesk", sans-serif; font-weight: 700;
+    font-size: clamp(36px, 7vw, 60px); line-height: 1.05; letter-spacing: -1.5px;
+    margin: 48px 0 16px;
+  }
+  h1 span { color: var(--teal); }
+  p.lede { font-size: 19px; line-height: 1.5; color: var(--muted); margin: 0 0 36px; max-width: 34em; }
+  .soon {
+    display: inline-flex; align-items: center; gap: 10px; align-self: flex-start;
+    padding: 10px 16px; border-radius: 999px; background: #E3F3F1; color: #08504C;
+    font-weight: 500; font-size: 15px;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); }
+  footer { padding: 24px 28px; text-align: center; font-size: 14px; color: var(--muted); }
+  footer a { color: var(--teal); }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo">
+    <svg viewBox="0 0 88 96" aria-hidden="true">
+      <rect x="4" y="8" width="80" height="80" rx="22" fill="#0B6B66"/>
+      <path d="M44 24 C44 24 26 45 26 58 A18 18 0 0 0 62 58 C62 45 44 24 44 24 Z" fill="#FFFFFF"/>
+      <path d="M36 60 A8 8 0 0 0 44 68" fill="none" stroke="#0B6B66" stroke-width="4" stroke-linecap="round"/>
+    </svg>
+    <span class="word">glyfolio<sup class="tm">™</sup></span>
+  </div>
+  <h1>Insulin plans,<br><span>made clear.</span></h1>
+  <p class="lede">A simpler way for clinics to hand off insulin plans, and for patients to follow them.</p>
+  <div class="soon"><span class="dot" aria-hidden="true"></span>Coming soon</div>
+</main>
+<footer>© 2026 Glyfolio · <a href="mailto:hello@glyfolio.com">hello@glyfolio.com</a></footer>
+</body>
+</html>

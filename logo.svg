@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-label="Glyfolio">
+  <rect x="4" y="8" width="80" height="80" rx="22" fill="#0B6B66"/>
+  <path d="M62 8 H70 A14 14 0 0 1 84 22 V30 Z" fill="#0E1A2B" opacity="0.35"/>
+  <path d="M44 24 C44 24 26 45 26 58 A18 18 0 0 0 62 58 C62 45 44 24 44 24 Z" fill="#FFFFFF"/>
+  <path d="M36 60 A8 8 0 0 0 44 68" fill="none" stroke="#0B6B66" stroke-width="4" stroke-linecap="round"/>
+  <text x="100" y="66" font-family="'Space Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#0E1A2B">glyfolio<tspan dx="3" dy="-28" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="500" letter-spacing="0" fill="#4A5A70">™</tspan></text>
+</svg>
